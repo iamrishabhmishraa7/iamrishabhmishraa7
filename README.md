@@ -1,33 +1,40 @@
-## Hi there, I’m Rishabh Mishra 👋
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Rishabh Mishra, CSE undergraduate at GLA University"></p>
 
-**B.Tech CSE student (1st year) · IoT and software builder**
+<p align="center">
+<img src="https://img.shields.io/badge/CSE_Undergraduate-GLA-c1121f">
+<img src="https://img.shields.io/badge/Focus-Software_Engineering_%26_Startups-e63946">
+<img src="https://img.shields.io/badge/Mindset-Code_%E2%80%A2_Build_%E2%80%A2_Learn-1d3557">
+</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/rishabh-mishra-289389384"><img src="https://img.shields.io/badge/LinkedIn-Connect-c1121f"></a>
+<a href="mailto:iamrishabhmishraa7@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-e63946?logo=gmail&logoColor=white"></a>
+</p>
 
-I like turning ideas into working prototypes, from sensors on a breadboard to apps that make campus life easier.
+---
 
-## 🚀 What I’m working on
--⁕ PyroCell AI**: a college proof-of-concept for early off-gas detection in EV battery packs, built around ESP32
--⁕ CampusHive**: a planned campus app with maps, bus timings, canteen crowd checks and communities
--⁕ Kyntrix**: my hackathon organisation
+## ✦ About Me
+I’m **Rishabh Mishra**, a **Computer Science & Engineering undergraduate at GLA University**, Greater Noida, Uttar Pradesh, India.
 
-## 🛠️ Tools and interests
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-0A66C2?style=flat)
+I like turning programming concepts into working software, seeing how systems fit together and improving one project at a time. My interests include **software engineering, mathematics, AI/ML, robotics and startups**.
 
-## 🤝 Let’s connect
-I’m open to hackathons, collaborations and learning from other builders. 👋
+Outside coding, I enjoy **business, music and travelling**.
 
-<!--
-**iamrishabhmishraa7/iamrishabhmishraa7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
+### Languages
+<img src="https://skillicons.dev/icons?i=python,cpp" alt="Python, C++">
 
-Here are some ideas to get you started:
+### IDEs & Developer Tools
+<img src="https://skillicons.dev/icons?i=vscode,idea,git,github" alt="VS Code, IntelliJ IDEA, Git, GitHub">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Code::Blocks` · `Visual Studio Code` · `IntelliJ IDEA` · `Git` · `GitHub`
+
+### Technical Foundations
+`Python` · `Problem Solving` · `IoT Projects` · `Startups`
+
+## 📂 Featured Projects
+⁕ **Veloxa** ⁕ **Kyntrix** ⁕ **PyroCell AI** ⁕ **CampusHive**
+
+<p align="center">
+<img src="assets/veloxa.svg" width="49%" alt="Veloxa"> <img src="assets/kyntrix.svg" width="49%" alt="Kyntrix">
+<img src="assets/pyrocell.svg" width="49%" alt="PyroCell AI"> <img src="assets/campushive.svg" width="49%" alt="CampusHive">
+</p>

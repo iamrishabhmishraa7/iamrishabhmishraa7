@@ -1,10 +1,5 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Rishabh Mishra, CSE undergraduate at GLA University"></p>
+<p align="center"><img src="assets/banner2.svg" width="100%" alt="Rishabh Mishra, CSE undergraduate at GLA University"></p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/CSE_Undergraduate-GLA-c1121f">
-<img src="https://img.shields.io/badge/Focus-Software_Engineering_%26_Startups-e63946">
-<img src="https://img.shields.io/badge/Mindset-Code_%E2%80%A2_Build_%E2%80%A2_Learn-1d3557">
-</p>
 <p align="center">
 <a href="https://www.linkedin.com/in/rishabh-mishra-289389384"><img src="https://img.shields.io/badge/LinkedIn-Connect-c1121f"></a>
 <a href="mailto:iamrishabhmishraa7@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-e63946?logo=gmail&logoColor=white"></a>

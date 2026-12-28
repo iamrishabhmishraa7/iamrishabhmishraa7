@@ -5,9 +5,9 @@
 I like turning ideas into working prototypes, from sensors on a breadboard to apps that make campus life easier.
 
 ## 🚀 What I’m working on
-- **⁕ PyroCell AI**: a college proof-of-concept for early off-gas detection in EV battery packs, built around ESP32
-- **⁕ CampusHive**: a planned campus app with maps, bus timings, canteen crowd checks and communities
-- **⁕ Kyntrix**: my hackathon organisation
+⁕ PyroCell AI**: a college proof-of-concept for early off-gas detection in EV battery packs, built around ESP32
+⁕ CampusHive**: a planned campus app with maps, bus timings, canteen crowd checks and communities
+⁕ Kyntrix**: my hackathon organisation
 
 ## 🛠️ Tools and interests
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
